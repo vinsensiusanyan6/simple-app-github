@@ -1,5 +1,5 @@
 services:
   webserver:
-    image: ghcr.io/vinsensiusanyan/nginx-username_adinusa
+    image: ghcr.io/vinsensiusanyan6/nginx-anyan
     ports:
       - "8080:80"
